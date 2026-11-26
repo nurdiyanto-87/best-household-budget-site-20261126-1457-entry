@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dompet Wijaya — Anggaran Rumah Tangga Keluarga Wijaya</title>
+<meta name="description" content="Dompet Wijaya: anggaran rumah tangga Keluarga Wijaya. Lacak pemasukan, pengeluaran, tagihan, dan tujuan tabungan — semua dalam Rupiah, semua tersimpan di peramban Anda.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">Rp</span>
+    <div>
+      <strong>Dompet Wijaya</strong>
+      <span class="brand-sub">Anggaran Keluarga Wijaya &middot; Jakarta</span>
+    </div>
+  </div>
+  <div class="month-picker">
+    <label for="month-select">Bulan</label>
+    <select id="month-select" aria-label="Pilih bulan">
+      <option value="2026-11">November 2026</option>
+      <option value="2026-10">Oktober 2026</option>
+    </select>
+  </div>
+</header>
+
+<nav class="mainnav" aria-label="Navigasi utama">
+  <a href="#/" data-route="">Dasbor</a>
+  <a href="#/transaksi" data-route="transaksi">Transaksi</a>
+  <a href="#/anggaran" data-route="anggaran">Anggaran</a>
+  <a href="#/tagihan" data-route="tagihan">Tagihan</a>
+  <a href="#/tujuan" data-route="tujuan">Tujuan</a>
+  <a href="#/laporan" data-route="laporan">Laporan</a>
+</nav>
+
+<main id="view" class="view" aria-live="polite"></main>
+
+<footer class="site-footer">
+  <p><strong>Dompet Wijaya</strong> — dibuat untuk Keluarga Wijaya (Budi, Sari, Nara &amp; Dimas).
+  Semua angka adalah contoh dalam Rupiah. Perubahan tersimpan di peramban Anda
+  (<span id="storage-note">localStorage</span>); tombol <button type="button" class="linklike" id="reset-data">pulihkan data contoh</button>
+  mengembalikan angka awal.</p>
+  <p class="fineprint">Tidak ada akun, tidak ada pelacak, tidak ada data yang dikirim ke mana pun — situs ini bekerja sepenuhnya offline.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
