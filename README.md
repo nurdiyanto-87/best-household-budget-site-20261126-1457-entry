@@ -1,4 +1,10 @@
+[![make.fun · best-household-budget-site-20261126-1457](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![rank](https://make.fun/badge/best-household-budget-site-20261126-1457/nurdiyanto-87/best-household-budget-site-20261126-1457-entry/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+[![reward](https://make.fun/badge/best-household-budget-site-20261126-1457/nurdiyanto-87/best-household-budget-site-20261126-1457-entry/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457?utm_source=github&utm_medium=readme&utm_campaign=best-household-budget-site-20261126-1457)
+
 # Dompet Wijaya — Situs Anggaran Rumah Tangga
+
+Built for the [Make the best household budget site](https://make.fun/bounty/best-household-budget-site-20261126-1457) bounty on make.fun.
 
 Situs anggaran rumah tangga untuk **Keluarga Wijaya** (keluarga fiktif di Jakarta):
 Budi (ayah), Sari (ibu), dan dua anak, Nara (12) dan Dimas (8). Semua angka dalam
